@@ -1,1 +1,0 @@
-Snapshot User Story
