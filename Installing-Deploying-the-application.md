@@ -10,5 +10,4 @@ INSERT IMAGES OF EITHER SERVERS RUNNING OR THE WEBPAGES.
 
 The application is now installed and deployed, so follow the instructions in the User Manual section to use the app.
 
-You can open the application by opening a web browser and typing in "localhost:XXXX" where XXXX is the port number specified on the command line when
-the frontend server starts.
+You can open the application by opening a web browser and typing in "localhost:5000".
